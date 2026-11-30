@@ -3,7 +3,7 @@
 
 pkgname=python-smart_open
 _pkgname=smart_open
-pkgver=9.0.5
+pkgver=10.0.1
 pkgrel=1
 pkgdesc="Library for efficient streaming of very large files from/to S3, HDFS, WebHDFS, HTTP, or local (compressed) files"
 arch=('any')
@@ -18,7 +18,7 @@ makedepends=('python-build' 'python-installer' 'python-wheel' 'python-setuptools
 provides=("python-smart-open")
 conflicts=("python-smart-open")
 source=("${pkgname}-${pkgver}.tar.gz"::"https://github.com/RaRe-Technologies/${_pkgname}/archive/v${pkgver}.tar.gz")
-sha512sums=('a884b3885b2aed35aeaf1350d4bd8433ca996509edc043b3f309aa5f1e6c43334f34a9843ef6bd0355fa0cfdac59383a7340c7d17359a802ec737bfff4562611')
+sha512sums=('22417217e6dd82402e76ceedb530ef1340bba57e535b4d9cceb93a7e30e218b5fd21681ebc546315f447a2f6616032535bea19e1b91c7e711932043c4b40816a')
 
 build() {
 	cd "${srcdir}/${_pkgname}-${pkgver}"

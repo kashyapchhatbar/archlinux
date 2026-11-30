@@ -21,7 +21,8 @@ pkgbase = snakemake
 	depends = python-jinja<1:4.0
 	depends = python-jsonschema
 	depends = jupyter-nbformat
-	depends = python-packaging
+	depends = python-packaging>=24.0
+	depends = python-packaging<26
 	depends = python-psutil
 	depends = python-pulp>=2.3.1
 	depends = python-yaml

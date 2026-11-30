@@ -3,7 +3,7 @@
 pkgname=python-mmtf
 _name=mmtf-python
 pkgver=1.1.3
-pkgrel=5
+pkgrel=6
 pkgdesc="Python implementation of the macromolecular transmission format API"
 arch=('any')
 url="https://github.com/rcsb/mmtf-python"

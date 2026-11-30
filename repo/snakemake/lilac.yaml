@@ -20,7 +20,6 @@ repo_depends:
 - python-snakemake-interface-storage-plugins
 - python-throttler
 - python-yte
-- python-biopython
 - python-smart_open
 
 update_on:

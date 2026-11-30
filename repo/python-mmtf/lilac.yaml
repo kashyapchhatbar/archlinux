@@ -1,9 +1,14 @@
 maintainers:
 - github: kashyapchhatbar
 
-pre_build_script: aur_pre_build(maintainers='hseara')
+pre_build_script: |
+  if _G.newver:
+    update_pkgver_and_pkgrel(_G.newver.lstrip('v'))
 
-post_build: aur_post_build
+post_build: git_pkgbuild_commit
 
 update_on:
-- source: aur
+- source: github
+  github: rcsb/mmtf-python
+  use_max_tag: true
+  prefix: v

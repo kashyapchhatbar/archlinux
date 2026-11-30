@@ -1,6 +1,6 @@
 pkgbase = snakemake
 	pkgdesc = Python-based language and execution environment for GNU Make-like workflows
-	pkgver = 9.3.0
+	pkgver = 9.3.4
 	pkgrel = 1
 	url = https://snakemake.readthedocs.io
 	arch = any
@@ -9,6 +9,7 @@ pkgbase = snakemake
 	makedepends = python-build
 	makedepends = python-installer
 	makedepends = python-wheel
+	makedepends = python-setuptools-scm
 	depends = python-appdirs
 	depends = python-immutables
 	depends = python-configargparse
@@ -53,7 +54,7 @@ pkgbase = snakemake
 	optdepends = python-ftputil: For FTP support
 	optdepends = python-xrootd: For XRootD support
 	optdepends = slacker: For messaging
-	source = https://files.pythonhosted.org/packages/source/s/snakemake/snakemake-9.3.0.tar.gz
-	sha256sums = fbef1f10df5c75fd4806871fd17564d1eaebe74b945d3267771bd93d0d4b7de3
+	source = https://files.pythonhosted.org/packages/source/s/snakemake/snakemake-9.3.4.tar.gz
+	sha256sums = 1f90e675bf0d750d769ab6547697249084b0945fa46966a6f032c48f0594a5d7
 
 pkgname = snakemake

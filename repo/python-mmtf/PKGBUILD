@@ -9,7 +9,7 @@ arch=('any')
 url="https://github.com/rcsb/mmtf-python"
 license=('Apache-2.0')
 depends=('python-msgpack' 'python-numpy')
-makedepends=('python-build' 'python-installer' 'python-wheel')
+makedepends=('python-build' 'python-installer' 'python-setuptools' 'python-wheel')
 source=("${_name}-${pkgver}.tar.gz::${url}/archive/refs/tags/v${pkgver}.tar.gz")
 sha256sums=('777bcfe4c2dfc4810b78ff312d09d17dc0ed1bcc138cb7403e63e0a57285c6c9')
 

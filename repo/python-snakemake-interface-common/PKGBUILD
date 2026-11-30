@@ -15,7 +15,7 @@ sha256sums=('327502b1d37855c1425f296f0eaec785474d625629b2fb2127f867f8c9304d32')
 
 build() {
     cd "$_name-$pkgver"
-    python -m build --wheel --no-isolation
+    python -m build --wheel --no-isolation --skip-dependency-check
 }
 
 package() {

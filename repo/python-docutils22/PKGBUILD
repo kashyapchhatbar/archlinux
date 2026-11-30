@@ -3,7 +3,7 @@
 pkgname=python-docutils22
 _name=docutils
 pkgver=0.22.4
-pkgrel=1
+pkgrel=2
 pkgdesc='Set of tools for processing plaintext documentation (0.22 compatibility series)'
 arch=('any')
 url='https://docutils.sourceforge.io'

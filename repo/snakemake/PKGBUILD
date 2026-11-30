@@ -12,13 +12,13 @@ depends=(
     python-immutables
     python-configargparse
     'python-connection_pool>=0.0.3'
-    'python-docutils>=0.20' 'python-docutils<0.23'
+    'python-docutils'
     python-gitpython
     python-humanfriendly
     'python-jinja>=1:3.0' 'python-jinja<1:4.0'
     python-jsonschema
     jupyter-nbformat
-    'python-packaging>=24.0' 'python-packaging<26'
+    'python-packaging'
     python-psutil
     'python-pulp>=2.3.1' 'python-pulp<3.4'
     python-yaml
@@ -44,7 +44,7 @@ depends=(
     'python-yte>=1.5.5' 'python-yte<2.0'
     'python-dpath>=2.1.6' 'python-dpath<3.0.0'
     'python-conda-inject>=1.3.1' 'python-conda-inject<2.0'
-    'python-sqlmodel>=0.0.37' 'python-sqlmodel<0.0.38'
+    'python-sqlmodel'
 )
 makedepends=(python-setuptools python-build python-installer python-wheel python-setuptools-scm)
 optdepends=(

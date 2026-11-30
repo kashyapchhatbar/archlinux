@@ -1,7 +1,7 @@
 pkgbase = snakemake
 	pkgdesc = Python-based language and execution environment for GNU Make-like workflows
 	pkgver = 9.27.2
-	pkgrel = 1
+	pkgrel = 2
 	url = https://snakemake.readthedocs.io
 	arch = any
 	license = MIT
@@ -14,16 +14,14 @@ pkgbase = snakemake
 	depends = python-immutables
 	depends = python-configargparse
 	depends = python-connection_pool>=0.0.3
-	depends = python-docutils>=0.20
-	depends = python-docutils<0.23
+	depends = python-docutils
 	depends = python-gitpython
 	depends = python-humanfriendly
 	depends = python-jinja>=1:3.0
 	depends = python-jinja<1:4.0
 	depends = python-jsonschema
 	depends = jupyter-nbformat
-	depends = python-packaging>=24.0
-	depends = python-packaging<26
+	depends = python-packaging
 	depends = python-psutil
 	depends = python-pulp>=2.3.1
 	depends = python-pulp<3.4
@@ -56,8 +54,7 @@ pkgbase = snakemake
 	depends = python-dpath<3.0.0
 	depends = python-conda-inject>=1.3.1
 	depends = python-conda-inject<2.0
-	depends = python-sqlmodel>=0.0.37
-	depends = python-sqlmodel<0.0.38
+	depends = python-sqlmodel
 	optdepends = python-pygments: For report generation
 	optdepends = python-biopython: For GenBank/NCBI Entrez support
 	optdepends = python-easywebdav: For WebDAV support

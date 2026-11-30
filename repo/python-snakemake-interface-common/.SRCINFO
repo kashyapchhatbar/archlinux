@@ -1,7 +1,7 @@
 pkgbase = python-snakemake-interface-common
 	pkgdesc = Common functions and classes for Snakemake and its plugins
-	pkgver = 1.17.4
-	pkgrel = 5
+	pkgver = 1.24.1
+	pkgrel = 1
 	url = https://github.com/snakemake/snakemake-interface-common
 	arch = any
 	license = MIT
@@ -11,9 +11,8 @@ pkgbase = python-snakemake-interface-common
 	makedepends = python-wheel
 	depends = python-argparse_dataclass>=2.0.0
 	depends = python-configargparse>=1.7
-	depends = python-packaging>=24.0
-	depends = python-packaging<26.0
-	source = snakemake-interface-common-1.17.4.tar.gz::https://github.com/snakemake/snakemake-interface-common/archive/refs/tags/v1.17.4.tar.gz
-	sha256sums = 327502b1d37855c1425f296f0eaec785474d625629b2fb2127f867f8c9304d32
+	depends = python-packaging>=26.1
+	source = snakemake-interface-common-1.24.1.tar.gz::https://github.com/snakemake/snakemake-interface-common/archive/refs/tags/v1.24.1.tar.gz
+	sha256sums = e3a0117f8afedd859d31ae6fc96086e735b09196e7f5612da332faff6dd50020
 
 pkgname = python-snakemake-interface-common

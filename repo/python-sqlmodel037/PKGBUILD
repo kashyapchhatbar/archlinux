@@ -3,7 +3,7 @@
 pkgname=python-sqlmodel037
 _name=sqlmodel
 pkgver=0.0.37
-pkgrel=1
+pkgrel=2
 pkgdesc="SQL databases in Python (0.0.37 compatibility series)"
 url="https://sqlmodel.tiangolo.com"
 license=('MIT')

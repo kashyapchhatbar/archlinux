@@ -3,6 +3,7 @@ maintainers:
 
 repo_depends:
 - python-argparse_dataclass
+- python-packaging25
 
 pre_build_script: |
   if _G.newver:

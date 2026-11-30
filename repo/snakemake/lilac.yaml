@@ -13,6 +13,7 @@ repo_depends:
 - python-dpath
 - python-immutables
 - python-pulp
+- python-packaging25
 - python-snakemake-interface-common
 - python-snakemake-interface-executor-plugins
 - python-snakemake-interface-logger-plugins

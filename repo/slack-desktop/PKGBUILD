@@ -3,7 +3,7 @@
 # Contributor: Kyle Manna <kyle(at)kylemanna(dot)com>
 
 pkgname=slack-desktop
-pkgver=4.43.52
+pkgver=4.53.292
 pkgrel=1
 pkgdesc="Slack Desktop (Beta) for Linux"
 arch=('x86_64')
@@ -16,8 +16,8 @@ options=('!debug')
 source=("https://downloads.slack-edge.com/desktop-releases/linux/x64/${pkgver}/${pkgname}-${pkgver}-amd64.deb"
         "${pkgname}.patch")
 noextract=("${pkgname}-${pkgver}-amd64.deb")
-b2sums=('7e7845aecb1ee5d4b312db1371ee41b68964eeaad88a3cc3d18beb95aaa82e6d2a36c2c8eaf7e2c01cdd9a161a53b888ef6ce67e2dc3280881b017a06a813a1a'
-        'b5786265fcaf85be4134a444d5c2376f3b3753b667ac8b5237d74cbc643433148ec0a4f8ddfe65276d6029cc6941b464938e6c37f904c2369cbe14ca3f1819dd')
+b2sums=('7ff7b2ad59bab89b8e94421dc3ec25de1541b4608b90a2f4ee1f212b137cd2be75749f43cf08e4484e8c485d1088055ce67c2b8d1f0262a4fe38c3022420e6b5'
+        '103447636acd7ac2789d7d89008483a2077d862a51a64427a66c51e64dc9eac588de187f13df2778ccb7b24110a36c259b33c0074ff69c9bab3f89283a1efaf1')
 
 package() {
     bsdtar -O -xf "slack-desktop-${pkgver}"*.deb data.tar.xz | bsdtar -C "${pkgdir}" -xJf -

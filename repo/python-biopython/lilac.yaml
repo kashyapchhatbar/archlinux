@@ -4,5 +4,9 @@ maintainers:
 repo_depends:
 - python-mmtf
 
+pre_build_script: aur_pre_build(maintainers=['kbipinkumar', 'BioArchLinuxBot'])
+
+post_build: aur_post_build
+
 update_on:
 - source: aur

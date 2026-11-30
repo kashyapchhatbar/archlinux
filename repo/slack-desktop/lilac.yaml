@@ -4,5 +4,9 @@ maintainers:
 repo_depends:
 - uuid
 
+pre_build_script: aur_pre_build(maintainers='ogarcia')
+
+post_build: aur_post_build
+
 update_on:
 - source: aur

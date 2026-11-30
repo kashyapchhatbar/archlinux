@@ -1,0 +1,28 @@
+# Maintainer: Kashyap Chhatbar
+
+pkgname=python-sqlmodel037
+_name=sqlmodel
+pkgver=0.0.37
+pkgrel=1
+pkgdesc="SQL databases in Python (0.0.37 compatibility series)"
+url="https://sqlmodel.tiangolo.com"
+license=('MIT')
+arch=('any')
+depends=('python' 'python-pydantic>=2.11.0' 'python-sqlalchemy>=2.0.14'
+         'python-sqlalchemy<2.1.0')
+makedepends=('python-build' 'python-installer' 'python-pdm-backend' 'python-wheel')
+provides=('python-sqlmodel=0.0.37')
+conflicts=('python-sqlmodel')
+source=("${pkgname}-${pkgver}.tar.gz::https://github.com/fastapi/sqlmodel/archive/refs/tags/${pkgver}.tar.gz")
+sha256sums=('89f572c4f3eccd57c9a8e1483e51cbb23389a3ea29265d3a6071f37d735f6c05')
+
+build() {
+  cd "${_name}-${pkgver}"
+  python -m build --wheel --no-isolation
+}
+
+package() {
+  cd "${_name}-${pkgver}"
+  python -m installer --destdir="$pkgdir" dist/*.whl
+  install -Dm644 LICENSE "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
+}

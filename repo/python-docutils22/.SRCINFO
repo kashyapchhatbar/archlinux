@@ -1,0 +1,18 @@
+pkgbase = python-docutils22
+	pkgdesc = Set of tools for processing plaintext documentation (0.22 compatibility series)
+	pkgver = 0.22.4
+	pkgrel = 1
+	url = https://docutils.sourceforge.io
+	arch = any
+	license = LicenseRef-Public-Domain
+	license = BSD-2-Clause
+	makedepends = python-build
+	makedepends = python-flit-core
+	makedepends = python-installer
+	depends = python
+	provides = python-docutils=0.22.4
+	conflicts = python-docutils
+	source = https://downloads.sourceforge.net/docutils/docutils-0.22.4.tar.gz
+	b2sums = ec9ef492f067d91a3300a7707a88426d08714b85ff2970d6bdf8f94e8a7a42c576364445c0997dee5d19a76ab763793465ed131bb6ce6453c058d61371aed61c
+
+pkgname = python-docutils22

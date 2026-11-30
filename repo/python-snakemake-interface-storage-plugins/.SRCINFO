@@ -1,7 +1,7 @@
 pkgbase = python-snakemake-interface-storage-plugins
 	pkgdesc = Common functions and classes for Snakemake and its plugins
 	pkgver = 4.2.1
-	pkgrel = 1
+	pkgrel = 4
 	url = https://github.com/snakemake/snakemake-interface-storage-plugins
 	arch = any
 	license = MIT
@@ -9,10 +9,13 @@ pkgbase = python-snakemake-interface-storage-plugins
 	makedepends = python-installer
 	makedepends = python-wheel
 	makedepends = python-poetry-core
-	depends = python-snakemake-interface-common
-	depends = python-wrapt
-	depends = python-reretry
-	depends = python-throttler
+	depends = python-humanfriendly>=10.0
+	depends = python-humanfriendly<11
+	depends = python-snakemake-interface-common>=1.12.0
+	depends = python-tenacity>=9.1.4
+	depends = python-tenacity<10.0
+	depends = python-throttler>=1.2.2
+	depends = python-wrapt>=1.15.0
 	source = snakemake-interface-storage-plugins-4.2.1.tar.gz::https://github.com/snakemake/snakemake-interface-storage-plugins/archive/refs/tags/v4.2.1.tar.gz
 	sha256sums = 649c760926fe7d0b1643fb650f2d0eda24909d94d2633d29bd2e438fd20742fe
 

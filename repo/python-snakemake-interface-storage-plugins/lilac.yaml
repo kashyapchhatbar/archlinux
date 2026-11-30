@@ -2,7 +2,6 @@ maintainers:
 - github: kashyapchhatbar
 
 repo_depends:
-- python-reretry
 - python-snakemake-interface-common
 - python-throttler
 
@@ -17,3 +16,4 @@ update_on:
   github: snakemake/snakemake-interface-storage-plugins
   use_max_tag: true
   prefix: v
+  include_regex: v4\..*

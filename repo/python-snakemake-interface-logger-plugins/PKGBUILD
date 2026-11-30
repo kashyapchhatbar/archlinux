@@ -7,7 +7,7 @@ pkgdesc="Snakemake Logger Plugin Interface"
 arch=('any')
 url=https://github.com/snakemake/snakemake-interface-logger-plugins
 license=('MIT')
-depends=(python-snakemake-interface-common)
+depends=('python-snakemake-interface-common>=1.17.4')
 makedepends=(python-build python-installer python-wheel python-hatchling python-setuptools)
 source=($_name-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz)
 sha256sums=('b2cf926f06bc73f97a82cf7713f4f607f8735f128be3465ad1badfa8b9a04bb4')

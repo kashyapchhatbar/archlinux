@@ -1,6 +1,9 @@
 maintainers:
 - github: kashyapchhatbar
 
+repo_depends:
+- python-argparse_dataclass
+
 pre_build_script: |
   if _G.newver:
     update_pkgver_and_pkgrel(_G.newver.lstrip('v'))
@@ -12,3 +15,4 @@ update_on:
   github: snakemake/snakemake-interface-common
   use_max_tag: true
   prefix: v
+  include_regex: v(?:1\.(?:20|21|22)\..*|1\.23\.0)

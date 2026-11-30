@@ -1,7 +1,8 @@
 pkgbase = python-smart_open
 	pkgdesc = Library for efficient streaming of very large files from/to S3, HDFS, WebHDFS, HTTP, or local (compressed) files
-	pkgver = 7.2.0
+	pkgver = 10.0.1
 	pkgrel = 1
+	epoch = 1
 	url = https://github.com/RaRe-Technologies/smart_open
 	arch = any
 	license = MIT
@@ -9,6 +10,7 @@ pkgbase = python-smart_open
 	makedepends = python-installer
 	makedepends = python-wheel
 	makedepends = python-setuptools
+	makedepends = python-setuptools-scm
 	depends = python-wrapt
 	optdepends = python-boto3: AWS support
 	optdepends = python-requests: HTTP support
@@ -16,7 +18,7 @@ pkgbase = python-smart_open
 	optdepends = python-zstandard: zstd support
 	provides = python-smart-open
 	conflicts = python-smart-open
-	source = python-smart_open-7.2.0.tar.gz::https://github.com/RaRe-Technologies/smart_open/archive/v7.2.0.tar.gz
-	sha512sums = ca50037f45d6427cea34b4a3438465b3222fc4467f0f858a52caa80235e834fe23d2776e01ca391c14d3200739dc38232270f361c9a2739fd26624bbf0453165
+	source = python-smart_open-10.0.1.tar.gz::https://github.com/RaRe-Technologies/smart_open/archive/v10.0.1.tar.gz
+	sha512sums = 22417217e6dd82402e76ceedb530ef1340bba57e535b4d9cceb93a7e30e218b5fd21681ebc546315f447a2f6616032535bea19e1b91c7e711932043c4b40816a
 
 pkgname = python-smart_open

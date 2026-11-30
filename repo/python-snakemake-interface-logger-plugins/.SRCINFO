@@ -1,7 +1,7 @@
 pkgbase = python-snakemake-interface-logger-plugins
 	pkgdesc = Snakemake Logger Plugin Interface
 	pkgver = 1.2.3
-	pkgrel = 1
+	pkgrel = 4
 	url = https://github.com/snakemake/snakemake-interface-logger-plugins
 	arch = any
 	license = MIT
@@ -9,7 +9,8 @@ pkgbase = python-snakemake-interface-logger-plugins
 	makedepends = python-installer
 	makedepends = python-wheel
 	makedepends = python-hatchling
-	depends = python-snakemake-interface-common
+	makedepends = python-setuptools
+	depends = python-snakemake-interface-common>=1.17.4
 	source = snakemake-interface-logger-plugins-1.2.3.tar.gz::https://github.com/snakemake/snakemake-interface-logger-plugins/archive/refs/tags/v1.2.3.tar.gz
 	sha256sums = b2cf926f06bc73f97a82cf7713f4f607f8735f128be3465ad1badfa8b9a04bb4
 

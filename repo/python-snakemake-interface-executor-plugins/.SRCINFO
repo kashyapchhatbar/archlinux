@@ -1,7 +1,7 @@
 pkgbase = python-snakemake-interface-executor-plugins
 	pkgdesc = Common functions and classes for Snakemake and its plugins
 	pkgver = 9.3.5
-	pkgrel = 1
+	pkgrel = 4
 	url = https://github.com/snakemake/snakemake-interface-executor-plugins
 	arch = any
 	license = MIT
@@ -9,9 +9,9 @@ pkgbase = python-snakemake-interface-executor-plugins
 	makedepends = python-installer
 	makedepends = python-wheel
 	makedepends = python-poetry-core
-	depends = python-snakemake-interface-common
-	depends = python-throttler
-	depends = python-argparse_dataclass
+	depends = python-snakemake-interface-common>=1.19.0
+	depends = python-throttler>=1.2.2
+	depends = python-argparse_dataclass>=2.0.0
 	source = snakemake-interface-executor-plugins-9.3.5.tar.gz::https://github.com/snakemake/snakemake-interface-executor-plugins/archive/refs/tags/v9.3.5.tar.gz
 	sha256sums = 98f7db4409f878b82f01fff9709fba11121f7d84a791ce7680926a010ce223e7
 
